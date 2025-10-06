@@ -1,0 +1,154 @@
+#aboutSection{
+    padding: 2em;
+    color: #111111;
+}
+#aboutHeading,#myStackHeading,#myStoryHeading{
+    font-size:2.5em;
+    font-weight: 700;
+    padding-bottom: 0.5em;
+}
+#aboutSubHeading{
+   font-size:1.2em;
+    color:#777e90;
+    padding:0.1em 0em;
+    font-weight: 400;
+    padding-bottom: 0.5em;
+}
+#aboutHeading span,#myStackHeading span,#myStoryHeading span{
+    color:#4A7B9D;
+}
+
+/* .stack-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.stack-group h3 {
+  font-size: 1.2rem;
+  color: #111111; 
+  margin-bottom: 10px;
+  font-weight: 700;
+} */
+
+/* .stack-group ul {
+  list-style: none;
+  padding: 0;
+}
+
+.stack-group li {
+  background-color: white;
+  margin-bottom: 8px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  font-size: 0.95rem;
+  color: #777e90;
+} */
+ /* Animate float effect */
+@keyframes floatEffect {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+.stack-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding-top: 1em;
+}
+
+/* Group Titles */
+.stack-group h3 {
+  font-size: 1.2rem;
+  color: #4A7B9D;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+/* Stack Item List */
+.stack-group ul {
+  list-style: none;
+  padding: 0;
+}
+
+/* Stack Items with animation and palette */
+.stack-group li {
+  background-color: #f1f5f9; /* soft gray-blue background */
+  margin-bottom: 8px;
+  padding: 12px 16px;
+  border-left: 4px solid #4A7B9D;
+  border-radius: 10px;
+  font-size: 1rem;
+  color: #111111;
+  animation: floatEffect 3s ease-in-out infinite;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for interactivity */
+.stack-group li:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  background-color: #e4eef4; /* lighter version of your blue-gray */
+}
+
+
+
+#aboutDiv{
+    font-size:1em;
+    padding:0.1em 0em;
+    font-weight: 400;
+}
+.about-content{
+    padding-bottom: 1.5em;
+     color:#777e90;
+}
+.about-content span{
+    color: #4A7B9D;
+}
+#experienceSection {
+    padding: 2em;
+}
+ 
+#experienceHeading {
+ font-size:2.5em;
+ font-weight: 700;
+ padding-bottom: 0.5em;
+     color: #111111;
+}
+#experienceHeading span {
+ color:#4A7B9D;
+}
+.experience-item {
+  margin-bottom: 40px;
+  border-left: 4px solid #111111;
+  padding-left: 20px;
+  position: relative;
+}
+
+.experience-number {
+  position: absolute;
+  left: -40px;
+  top: 0;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.experience-item h3 {
+  font-size: 1.5em;
+  color: #111111;
+  margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.experience-item h4 {
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.experience-item p {
+  font-size: 1em;
+  line-height: 1.6;
+  color: #777e90;
+}

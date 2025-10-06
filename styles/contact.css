@@ -1,0 +1,52 @@
+#contactSection{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2em;
+    color: #111111;
+}
+#contactHeading{
+    font-size:2.5em;
+    font-weight: 700;
+    padding-bottom: 0.5em;
+}
+#contactHeading span{
+    color:#4A7B9D;
+}
+#contactContent{
+    font-size:1em;
+    color:#777e90;
+    padding:0.1em 0em;
+    max-width: 60%;
+    font-weight: 400;
+}
+#contactList{
+   padding:1em 0em;
+}
+#contactList li{
+  list-style: none;
+  font-size: 1em;
+}
+#contactList li:first-child a{
+text-decoration: none;
+ color:#4A7B9D;
+}
+.fa-envelope{
+   color:#111111;
+   padding: 0.5em 0.7em;
+}
+#contactList li:first-child a:hover{
+    color:#111111;
+}
+#contactList li:nth-child(2){
+     margin: 1em 0em 0em 0.5em;
+}
+#callButton{
+    padding:0.5em 1.5em 0.5em 1.5em;
+    border:none;
+    background-color: #4A7B9D;
+    color:#FFFFFF;
+    border-radius: 0.4em;
+    text-decoration: none;
+    font-size: 1em;
+}

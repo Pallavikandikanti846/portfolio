@@ -1,0 +1,345 @@
+/* ===== Reset and Base ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: unset;
+}
+
+body {
+  background-color: #EFE9E7;
+  font-family: "Roboto", sans-serif;
+  font-weight: 300;
+  padding: 1em 2.5em 1em 3.5em;
+  color: #4A7B9D;
+  text-align: justify;
+}
+
+/* ===== Header ===== */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5em;
+  font-family: "Lora", serif;
+  font-weight: 700;
+}
+
+#mainLogo {
+  font-size: 2em;
+}
+
+#mainLogo a {
+  text-decoration: none;
+  color: #111111;
+}
+
+#mainLogo span {
+  color: #4A7B9D;
+}
+
+#navList {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  font-size: 1em;
+}
+
+#navList li {
+  list-style: none;
+}
+
+#navList li a {
+  text-decoration: none;
+  color: #111111;
+  font-family: "Roboto", sans-serif;
+}
+
+#navList li a:hover {
+  color: #4A7B9D;
+}
+
+/* ===== Hero Section ===== */
+#mainSection {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-top: 0.8em;
+  padding: 1em 0em;
+}
+
+#heroSection {
+  padding: 1.5em;
+  min-width: 250px;
+  flex:1;
+}
+
+#mainHeading {
+  font-size: 1.5em;
+  color: #111111;
+}
+
+#roleHeader {
+  font-size: 4em;
+  font-weight: 500;
+  color: #111111;
+  opacity: 0;
+  transform: scale(0.9);
+  animation: fadeInScaleRole 3s ease-out forwards;
+  animation-delay: 0.8s;
+}
+
+#roleHeader span {
+  color: #4A7B9D;
+}
+
+@keyframes fadeInScaleRole {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+#mainContent {
+  font-size: 1em;
+  color: #111111;
+  padding: 0.1em 0em;
+}
+
+#imgDiv {
+  width: 20em;
+  height: 20em;
+  padding:2em;
+  border-radius: 50%;
+  border: 3px solid #111111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0; 
+  max-width: 50%;
+}
+
+#myImage {
+  width: 18em;
+  height: 15em;
+  border-radius: 50%;
+}
+
+/* ===== Projects Section ===== */
+#projectSection {
+  padding: 3em 0em;
+  text-align: center;
+}
+
+#projectHeading {
+  font-size: 2.5em;
+  font-weight: 700;
+  margin-bottom: 1em;
+  color: #111111;
+}
+
+#projectHeading span {
+  color: #4A7B9D;
+}
+
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 2rem 0;
+}
+
+/* ===== Project Card ===== */
+.project-card {
+  background-color: #222831;
+  color: #EEEEEE;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 15px 25px rgba(0, 173, 181, 0.15);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: floatIn 0.8s ease forwards, floatAnimation 4s ease-in-out;
+  text-decoration: none;
+}
+
+@keyframes floatIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatAnimation {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-6px);
+  }
+}
+
+.project-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 25px 35px rgba(0, 173, 181, 0.3);
+}
+
+.project-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-bottom: 4px solid #00ADB5;
+}
+
+.project-card h3 {
+  padding: 0.8rem 1rem 0.4rem;
+  font-size: 1.2rem;
+  color: #00ADB5;
+}
+
+.project-card p {
+  padding: 0 1rem 1rem;
+  font-size: 0.95rem;
+  color: #CCCCCC;
+}
+
+/* ===== Footer ===== */
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5em 3em 0em 0em;
+}
+
+#footerContent {
+  font-size: 1em;
+  color: #4A7B9D;
+}
+
+#mediaIconsList {
+  display: flex;
+  align-items: center;
+}
+
+#mediaIconsList li {
+  list-style: none;
+  font-size: 1.2em;
+  padding-right: 1em;
+}
+
+#mediaIconsList li a {
+  text-decoration: none;
+  color: #111111;
+}
+
+#mediaIconsList li a:hover {
+  color: #4A7B9D;
+}
+
+/* ===== Responsive Adjustments ===== */
+@media (max-width: 768px) {
+  #mainSection {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #heroSection, #imgDiv {
+    max-width: 100%;
+    padding: 1em;
+  }
+
+  #roleHeader {
+    font-size: 2.5em;
+  }
+
+  .projects-container {
+    grid-template-columns: 1fr;
+  }
+}
+/* Scrolling Icons Section */
+.scrolling-icons-container {
+  width: 100%;
+  overflow: hidden;
+  margin-top: 1em;
+  padding: 0.4em 0;
+  max-width: 100%;
+  height: 50px;
+  max-width: 50%;
+}
+
+.scrolling-icons-track {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+  animation: scrollIcons 20s linear infinite;
+  gap: 0.7em;
+  height: 100%;
+}
+
+.scrolling-icons-track i,
+.scrolling-icons-track img {
+  font-size: 1.3em;
+  height: 40px;
+  width: 40px;
+  object-fit: contain;
+  color: #4A7B9D;
+  flex-shrink: 0;
+  transition: transform 0.3s ease-in-out;
+  filter: grayscale(70%);
+}
+
+.scrolling-icons-track i:hover,
+.scrolling-icons-track img:hover {
+  transform: scale(1.2);
+  color: #00ADB5;
+  filter: grayscale(0%);
+}
+
+/* Animation */
+@keyframes scrollIcons {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .scrolling-icons-track i,
+  .scrolling-icons-track img {
+    font-size: 1em;
+    width: 30px;
+    height: 30px;
+  }
+  .scrolling-icons-container {
+    height: 40px;
+    margin-top: 0.5em;
+  }
+}
+
+@media (max-width: 480px) {
+  .scrolling-icons-track i,
+  .scrolling-icons-track img {
+    font-size: 0.9em;
+    width: 25px;
+    height: 25px;
+  }
+  .scrolling-icons-container {
+    height: 35px;
+    margin-top: 0.4em;
+  }
+}
