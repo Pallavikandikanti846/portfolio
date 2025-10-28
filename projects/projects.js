@@ -48,6 +48,45 @@ const projectsData = {
     ],
     githubLink: "https://github.com/Pallavikandikanti846/Click-To-Bloom", // <--- IMPORTANT: Replace with the actual GitHub repository link for this project
   },
+  "mapmytrip": {
+    title: "MapMyTrip",
+    tech: "Node.js, Express, Google Places API, Mapbox",
+    cardImage: "../assets/mapmytrip.png", // TODO: add this image to /assets
+    description: [
+      "Built a location discovery app with real-time nearby place search using Google Places API.",
+      "Integrated an interactive Mapbox map with custom markers, distance calculations, and directions.",
+      "Added rating/popularity filters and navigation features to improve trip planning.",
+      "Optimized backend (Node.js + Express) for fast responses (~200ms) on search/navigation."
+    ],
+    githubLink: "https://mapmytrip.onrender.com/" 
+  },
+
+  "opinion-on-quotes": {
+    title: "Opinion on Quotes",
+    tech: "ASP.NET Core, C#, SQL Server",
+    cardImage: "../assets/opiniononquotes.jpg", 
+    description: [
+      "Full-stack ASP.NET Core app featuring curated K-drama quotes with interactive discussions.",
+      "CRUD for quotes with advanced filtering, tagging, and search to boost discoverability.",
+      "Threaded comments, replies, and user auth via ASP.NET Identity.",
+      "Optimized EF Core queries to reduce response time on high-traffic views.",
+      "Admin moderation tools for content and user management."
+    ],
+    githubLink: "https://github.com/fastodigama/Opinion-on-quote.git"
+  },
+
+  "tiny-goals": {
+    title: "TinyGoals",
+    tech: "HTML, CSS, JavaScript",
+    cardImage: "../assets/tinygoals.png",
+     description: [ 
+      "Lightweight, gamified goal tracker with real-time progress and streak counters.",
+      "Responsive, minimal UI with fast rendering across devices.",
+      "Vanilla JS DOM interactions for goal lists and motivational prompts."
+    ],
+    githubLink: "https://pallavikandikanti846.github.io/Tiny-Goals/"
+  },
+
 };
 
 // Utility function to get query params
